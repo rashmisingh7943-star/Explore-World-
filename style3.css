@@ -1,0 +1,18 @@
+
+.about {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    font-size: 2rem;
+    line-height: 1.6;
+    background-color: #382f2f;
+    color: azure;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .about {
+        padding: 20px;
+        text-align: center;
+    }
+}
